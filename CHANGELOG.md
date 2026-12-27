@@ -11,6 +11,7 @@
 - Removed the visit fee, distance tiers, and the rush, after-hours, weekend, hospital/jail and waiting fees
 - Added the customer fee notice from A.A.C. Title 2, Chapter 12, Article 11, Exhibit 1
 - Added the 2026 thumbprint rule to the power of attorney and real estate pages
+- Added a photo of Lukas to the About page
 - Update the mileage rate on pricing.html when the state changes SAAM 5095
 
 ## November 10, 2026

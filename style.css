@@ -1576,3 +1576,22 @@ textarea:focus {
   .footer-inner { grid-template-columns: 1fr; }
   .footer-col li { padding: 3px 0; }
 }
+
+/* ---------- About photo ---------- */
+.about-intro {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 36px;
+  align-items: center;
+}
+.about-intro h2 { margin-top: 0; }
+.about-photo {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border-bottom: 4px solid var(--gold);
+}
+@media (max-width: 640px) {
+  .about-intro { grid-template-columns: 1fr; gap: 24px; }
+  .about-photo { max-width: 300px; margin: 0 auto; }
+}
