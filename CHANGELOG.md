@@ -1,5 +1,14 @@
 # Changelog
 
+## December 26, 2026
+- Pointed canonical tags, sitemap, robots.txt and schema at the www address, which is where the site redirects
+- Added the notary advertising statement required by A.R.S. 41-273(D) to every footer. Keep the wording exact
+- Added service pages (hospital, power of attorney, wills and trusts, real estate, business), service areas, about, a questions hub with eight question pages, and a 404 page
+- Rewrote page titles and main headings, and pointed internal links at the clean URLs
+- Changed the business schema type to Notary, added Service and Breadcrumb schema, fixed social share images
+- Compressed the main images and added a smaller home image for phones
+- Fees were not changed
+
 ## November 10, 2026
 - Changed contact email site-wide to Scottsdalenotarypros@gmail.com
 - Rebuilt pricing page with fixed prices: loan signings, general notary services, travel fees by distance from 85260, add-ons, and example totals

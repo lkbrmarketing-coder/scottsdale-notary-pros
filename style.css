@@ -1108,7 +1108,7 @@ textarea:focus {
   margin: 0 auto;
   padding: 60px 24px 48px;
   display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr;
+  grid-template-columns: 1.3fr 1fr 1fr 1.3fr;
   gap: 48px;
 }
 
@@ -1137,7 +1137,7 @@ textarea:focus {
 
 .footer-loc { color: rgba(255, 255, 255, 0.65); font-size: 14px; margin: 0; }
 
-.footer-col h4 {
+.footer-col h3 {
   color: var(--gold);
   font-family: var(--font-body);
   font-size: 14px;
@@ -1510,3 +1510,69 @@ textarea:focus {
 }
 
 .pro-split .nna-badge-lg { justify-self: center; }
+
+/* ============================================= Content page additions === */
+
+.page-hero-short { min-height: 320px; }
+
+.crumbs { max-width: 760px; margin: 0 auto; font-size: 14px; color: var(--text-muted); padding-bottom: 32px; }
+.crumbs a { text-decoration: underline; }
+
+.prose { max-width: 760px; margin: 0 auto; }
+.prose h2 { font-size: 28px; margin: 44px 0 14px; }
+.prose ul:not(.question-list),
+.prose ol { margin: 0 0 18px; padding-left: 24px; }
+.prose ul:not(.question-list) { list-style: disc; }
+.prose li { margin-bottom: 8px; }
+.prose a { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.prose .sources {
+  margin-top: 44px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.answer-box {
+  background: var(--cream);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 22px 26px;
+  font-size: 18px;
+}
+
+.question-list { display: grid; gap: 0; margin-bottom: 28px; }
+.question-list li { padding: 20px 0; margin: 0; border-bottom: 1px solid var(--border); }
+.question-list a { font-size: 18px; font-weight: 600; }
+.question-list a:hover { text-decoration: underline; }
+.question-list p { margin: 6px 0 0; font-size: 15px; color: var(--text-muted); }
+
+.compare-table thead th:last-child { text-align: left; }
+
+.compare-table td:last-child {
+  text-align: left;
+  font-weight: 400;
+  color: var(--text-dark);
+  white-space: normal;
+}
+.compare-table td:first-child { font-weight: 700; }
+
+.service-links { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 24px; }
+
+/* Statement required by A.R.S. 41-273(D): keep it readable. */
+.legal-statement { max-width: 900px; margin: 0 auto; padding: 0 24px 36px; text-align: center; }
+.legal-statement p { font-size: 16px; font-weight: 600; line-height: 1.6; color: var(--white); margin: 0; }
+
+.footer-col a { overflow-wrap: anywhere; }
+
+@media (max-width: 1024px) {
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .hero { background-image: url('/images/hero-notary-signing-mobile.jpg'); }
+  .page-hero-short { min-height: 240px; }
+  .prose h2 { font-size: 24px; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-col li { padding: 3px 0; }
+}

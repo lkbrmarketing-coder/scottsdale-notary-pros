@@ -47,7 +47,7 @@
   if (page === '') page = 'index';
 
   document.querySelectorAll('.nav-links a, .nav-overlay a').forEach(function (link) {
-    var href = (link.getAttribute('href') || '').replace(/\.html$/, '');
+    var href = (link.getAttribute('href') || '').replace(/^\//, '').replace(/\.html$/, '') || 'index';
     if (href && href === page && !link.classList.contains('nav-overlay-cta')) {
       link.classList.add('active');
     }
