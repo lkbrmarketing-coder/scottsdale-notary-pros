@@ -7,7 +7,11 @@
 - Rewrote page titles and main headings, and pointed internal links at the clean URLs
 - Changed the business schema type to Notary, added Service and Breadcrumb schema, fixed social share images
 - Compressed the main images and added a smaller home image for phones
-- Fees were not changed
+- Rebuilt fees: $10 per notary signature, round-trip mileage at the State of Arizona rate ($0.76 from October 19, 2026), and separate administrative services
+- Removed the visit fee, distance tiers, and the rush, after-hours, weekend, hospital/jail and waiting fees
+- Added the customer fee notice from A.A.C. Title 2, Chapter 12, Article 11, Exhibit 1
+- Added the 2026 thumbprint rule to the power of attorney and real estate pages
+- Update the mileage rate on pricing.html when the state changes SAAM 5095
 
 ## November 10, 2026
 - Changed contact email site-wide to Scottsdalenotarypros@gmail.com
